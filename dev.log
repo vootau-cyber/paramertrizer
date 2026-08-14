@@ -1,0 +1,14 @@
+▲ Next.js 16.3.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.20.189:3000
+- Environments: .env
+✓ Ready in 297ms
+✓ Running next.config.ts took 38ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+ GET / 404 in 2.2s (next.js: 2.1s, application-code: 123ms)
+ GET / 404 in 29ms (next.js: 6ms, application-code: 23ms)
