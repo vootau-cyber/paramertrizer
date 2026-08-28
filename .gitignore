@@ -1,2 +1,43 @@
-skills/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data
+python-app/data/
+python-app/data/versions/
+*.log
+
+# Environment
+.env
+
+# Upload
+upload/
+
+# Docker
+.docker/
+
+# Next.js (not used on this branch)
+.next/
 node_modules/
+out/

@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: params_getter
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./seed:/app/seed
+    restart: unless-stopped
+    environment:
+      - FLASK_ENV=production
+      - PYTHONUNBUFFERED=1
+      # PostgreSQL + Apache AGE connection (read-only autocomplete)
+      - DB_HOST=${DB_HOST:-postgres}
+      - DB_PORT=${DB_PORT:-5432}
+      - DB_NAME=${DB_NAME:-maritime_security}
+      - DB_USER=${DB_USER:-postgres}
+      - DB_PASSWORD=${DB_PASSWORD:-}
+      - AGE_GRAPH_NAME=${AGE_GRAPH_NAME:-maritime_graph}
